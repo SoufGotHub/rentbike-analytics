@@ -1,0 +1,26 @@
+{
+  "rows": 17379,
+  "start_date": "2011-01-01",
+  "end_date": "2012-12-31",
+  "total_rentals": 3292679,
+  "registered_share": 0.8116983161735475,
+  "casual_share": 0.18830168382645257,
+  "rentals_2011": 1243103,
+  "rentals_2012": 2049576,
+  "growth_2012": 0.6487579870694544,
+  "mae": 24.733245849609375,
+  "r2": 0.9487745761871338,
+  "peak_hour": 17,
+  "peak_hour_avg": 461.45205479452056,
+  "best_weather": "Clear",
+  "paths": {
+    "correlation": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\01_correlation_matrix.png",
+    "continuous": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\02_continuous_drivers.png",
+    "categorical": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\03_categorical_boxplots.png",
+    "hourly": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\04_hourly_pattern.png",
+    "monthly": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\05_monthly_evolution.png",
+    "weather": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\06_weather_impact.png",
+    "importance": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\07_feature_importance.png",
+    "performance": "C:\\Users\\user\\Desktop\\RentBike\\ppt_professional_media\\08_model_performance.png"
+  }
+}
